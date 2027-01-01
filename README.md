@@ -1,4 +1,4 @@
-# 駱駝盃 倒行逆駛 Dune Stackers: Wrong Way
+# 駱駝盃 2.0 Dune Stackers 2.0
 
 The harder edition, for 3 to 8 players around one iPad. Two extra camels run the wrong way and carry the others back. Cantonese and English host, computer players.
 
